@@ -18,6 +18,8 @@ from app.schemas.response import ApiResponse, success_response
 from app.services.role_service import seed_default_roles, seed_default_super_admin
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     Base.metadata.create_all(bind=engine)
